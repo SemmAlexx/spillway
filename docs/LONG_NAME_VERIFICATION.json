@@ -1,0 +1,114 @@
+[
+  {
+    "width": 360,
+    "view": "Request bench",
+    "document": 360,
+    "pass": true,
+    "viewport": 360
+  },
+  {
+    "width": 360,
+    "view": "Traffic",
+    "document": 360,
+    "pass": true,
+    "viewport": 360
+  },
+  {
+    "width": 360,
+    "view": "Project policy",
+    "document": 360,
+    "pass": true,
+    "viewport": 360
+  },
+  {
+    "width": 360,
+    "view": "Protocol & scope",
+    "document": 360,
+    "pass": true,
+    "viewport": 360
+  },
+  {
+    "width": 390,
+    "view": "Request bench",
+    "document": 390,
+    "pass": true,
+    "viewport": 390
+  },
+  {
+    "width": 390,
+    "view": "Traffic",
+    "document": 390,
+    "pass": true,
+    "viewport": 390
+  },
+  {
+    "width": 390,
+    "view": "Project policy",
+    "document": 390,
+    "pass": true,
+    "viewport": 390
+  },
+  {
+    "width": 390,
+    "view": "Protocol & scope",
+    "document": 390,
+    "pass": true,
+    "viewport": 390
+  },
+  {
+    "width": 768,
+    "view": "Request bench",
+    "document": 768,
+    "pass": true,
+    "viewport": 768
+  },
+  {
+    "width": 768,
+    "view": "Traffic",
+    "document": 768,
+    "pass": true,
+    "viewport": 768
+  },
+  {
+    "width": 768,
+    "view": "Project policy",
+    "document": 768,
+    "pass": true,
+    "viewport": 768
+  },
+  {
+    "width": 768,
+    "view": "Protocol & scope",
+    "document": 768,
+    "pass": true,
+    "viewport": 768
+  },
+  {
+    "width": 1440,
+    "view": "Request bench",
+    "document": 1440,
+    "pass": true,
+    "viewport": 1440
+  },
+  {
+    "width": 1440,
+    "view": "Traffic",
+    "document": 1440,
+    "pass": true,
+    "viewport": 1440
+  },
+  {
+    "width": 1440,
+    "view": "Project policy",
+    "document": 1440,
+    "pass": true,
+    "viewport": 1440
+  },
+  {
+    "width": 1440,
+    "view": "Protocol & scope",
+    "document": 1440,
+    "pass": true,
+    "viewport": 1440
+  }
+]

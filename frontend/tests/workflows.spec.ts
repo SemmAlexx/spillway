@@ -278,6 +278,7 @@ test("all four views fit four viewport widths", async ({ page }) => {
         await page.evaluate(
           () => document.documentElement.scrollWidth <= innerWidth + 1,
         ),
+        `${width}px: ${name}`,
       ).toBe(true);
     }
   }

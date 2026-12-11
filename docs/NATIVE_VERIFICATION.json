@@ -56,5 +56,7 @@
     ],
     "prompt_and_client_key_absent": true
   },
-  "native_check_count": 20
+  "native_check_count": 20,
+  "checkpoint_files_verified_against_pinned_upstream": 9,
+  "checkpoint_manifest": "config/checkpoint-manifest.json"
 }

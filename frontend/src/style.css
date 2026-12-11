@@ -983,6 +983,10 @@ h3 {
   font-size: 22px;
   margin-top: 5px;
   letter-spacing: -0.7px;
+  overflow-wrap: anywhere;
+}
+.section-heading > div {
+  min-width: 0;
 }
 .section-heading h2 > span {
   display: inline-block;
@@ -1153,6 +1157,7 @@ h3 {
   margin-top: 7px;
 }
 .policy-panel {
+  min-width: 0;
   background: #fff;
   border: 1px solid #cfd7e4;
 }
@@ -1219,6 +1224,7 @@ h3 {
   border-top: 1px solid #dfe6f0;
 }
 .audit-panel {
+  min-width: 0;
   background: #f8faff;
   border: 1px solid #d1dbea;
   align-self: start;
