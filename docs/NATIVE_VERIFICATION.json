@@ -1,0 +1,60 @@
+{
+  "status": "passed",
+  "provider": {
+    "boundary": "One local model, primary/fallback paths on the same process; not independent-provider HA.",
+    "kind": "mlx",
+    "model": "mlx-community/Qwen3-1.7B-4bit",
+    "ready": true,
+    "revision": "3b1b1768f8f8cf8351c712464f906e86c2b8269e"
+  },
+  "checks": [
+    "actual_mlx_adapter_and_pinned_model",
+    "actual_model_completed_with_usage",
+    "cache_no_attempt_or_new_charge",
+    "pre_content_503_fallback_reserves_and_accounts_both",
+    "partial_real_model_text_no_fallback",
+    "missing_usage_full_reservation",
+    "idempotent_replay_keeps_original_receipt_and_attempt",
+    "valid_client_key_authorizes_own_receipt",
+    "client_port_does_not_expose_operator",
+    "old_client_key_revoked",
+    "replacement_client_key_scoped",
+    "quota_block_before_upstream",
+    "reasoned_versioned_policy_review",
+    "stale_policy_conflicts",
+    "real_client_disconnect_releases_hold",
+    "durable_hold_before_process_kill",
+    "actual_sigkill_restart_accounts_unknown_attempt",
+    "completed_receipt_unchanged_by_restart",
+    "uncertain_operation_not_reexecuted",
+    "actual_official_collector_received_native_trace_without_bodies_or_keys"
+  ],
+  "healthy_request_id": "req_f7fe27fafdf2a6f6f56404163d0d50d0",
+  "healthy_trace_id": "7ba1fb89aade4fabd13f1d677e8ae2eb",
+  "crash_request_id": "req_51aeab240112c586382b4eff9e85acca",
+  "protocol_fixture_used": false,
+  "boundary": "Controlled synthetic local requests; observations are not latency benchmarks or customer production claims.",
+  "collector": {
+    "version": "0.167.0",
+    "transport": "actual OTLP HTTP/protobuf to 127.0.0.1:8928/v1/traces",
+    "observed_spans": [
+      {
+        "trace_id": "7ba1fb89aade4fabd13f1d677e8ae2eb",
+        "span_id": "3f909a8ee898dea4",
+        "name": "quota.admission"
+      },
+      {
+        "trace_id": "7ba1fb89aade4fabd13f1d677e8ae2eb",
+        "span_id": "5bdcaf8550942810",
+        "name": "provider.primary"
+      },
+      {
+        "trace_id": "7ba1fb89aade4fabd13f1d677e8ae2eb",
+        "span_id": "b49db378553489e7",
+        "name": "gateway.request"
+      }
+    ],
+    "prompt_and_client_key_absent": true
+  },
+  "native_check_count": 20
+}

@@ -1,0 +1,107 @@
+{
+  "receipt": {
+    "id": "req_76b95e44925f9d37d9059f604b471c2d",
+    "project_id": "prj_2637744adfdb49f3bdc3ae27b7822547",
+    "project_name": "Streaming reliability lab",
+    "policy_version": 1,
+    "policy": {
+      "daily_units": 10000,
+      "max_output": 128,
+      "concurrent": 2,
+      "requests_per_minute": 120,
+      "timeout_ms": 20000,
+      "cache_seconds": 300,
+      "fallback": true
+    },
+    "state": "completed",
+    "reason": "Provider completed (stop).",
+    "scenario": "unavailable",
+    "provider_kind": "mlx",
+    "input_hash": "1b71ff6063b0234162e45fc3cb657847170dd43630818cd71de4684f772bd951",
+    "input_bytes": 80,
+    "max_tokens": 96,
+    "started_at": "2026-12-11T19:32:10.588554Z",
+    "ended_at": "2026-12-11T19:32:10.743874Z",
+    "trace_id": "96c73d61f0dd72c13e91c08d11b0509e",
+    "answer": "",
+    "cache_from": "",
+    "replays": 0,
+    "accounted": 371,
+    "held": 0,
+    "duration_ms": 155.32,
+    "first_token_ms": 38.332,
+    "attempts": [
+      {
+        "id": "att_5874082c92fb810266a9a102d5581e10",
+        "number": 1,
+        "route": "primary",
+        "day": "2026-12-11",
+        "state": "failed",
+        "reserved": 304,
+        "accounted": 304,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "usage_known": false,
+        "http_status": 503,
+        "started_at": "2026-12-11T19:32:10.588554Z",
+        "ended_at": "2026-12-11T19:32:10.589718Z",
+        "note": "Unknown upstream usage: full reservation accounted."
+      },
+      {
+        "id": "att_a460fa24993d66cb50c5a54f3a8085a7",
+        "number": 2,
+        "route": "fallback",
+        "day": "2026-12-11",
+        "state": "completed",
+        "reserved": 304,
+        "accounted": 67,
+        "input_tokens": 28,
+        "output_tokens": 39,
+        "usage_known": true,
+        "http_status": 200,
+        "started_at": "2026-12-11T19:32:10.590021Z",
+        "ended_at": "2026-12-11T19:32:10.743764Z",
+        "note": "Settled against provider-reported token usage."
+      }
+    ],
+    "spans": [
+      {
+        "name": "quota.admission",
+        "span_id": "6efcd3d0cde70ddb",
+        "start_ms": 0,
+        "duration_ms": 0.295,
+        "outcome": "ok"
+      },
+      {
+        "name": "provider.primary",
+        "span_id": "94cf9bc8423fee17",
+        "start_ms": 0.415,
+        "duration_ms": 0.961,
+        "outcome": "upstream_error"
+      },
+      {
+        "name": "quota.fallback_reservation",
+        "span_id": "3d34fb6b5e7396c8",
+        "start_ms": 1.465,
+        "duration_ms": 0.173,
+        "outcome": "ok"
+      },
+      {
+        "name": "provider.fallback",
+        "span_id": "17b8802731e7503f",
+        "start_ms": 1.727,
+        "duration_ms": 153.561,
+        "outcome": "ok"
+      },
+      {
+        "name": "gateway.total",
+        "span_id": "3edb9fa2df804f37",
+        "start_ms": 0,
+        "duration_ms": 155.32,
+        "outcome": "completed"
+      }
+    ]
+  },
+  "privacy": "Prompt bodies, response text and authorization keys are excluded from this export.",
+  "accounting": "Quota units are local controls, not an upstream currency invoice."
+}

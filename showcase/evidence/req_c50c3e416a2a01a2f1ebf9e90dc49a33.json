@@ -1,0 +1,46 @@
+{
+  "receipt": {
+    "id": "req_c50c3e416a2a01a2f1ebf9e90dc49a33",
+    "project_id": "prj_872a39c948949c902d496f44f308a9ca",
+    "project_name": "Admission boundary",
+    "policy_version": 1,
+    "policy": {
+      "daily_units": 100,
+      "max_output": 128,
+      "concurrent": 2,
+      "requests_per_minute": 120,
+      "timeout_ms": 20000,
+      "cache_seconds": 300,
+      "fallback": true
+    },
+    "state": "blocked",
+    "reason": "This request's conservative reservation would exceed the current UTC day's available quota.",
+    "scenario": "healthy",
+    "provider_kind": "mlx",
+    "input_hash": "d10b6345e8f8edf38a737cc10aef57382187f14f13fa8563238085076858c81c",
+    "input_bytes": 80,
+    "max_tokens": 96,
+    "started_at": "2026-12-11T19:32:11.0518Z",
+    "ended_at": "2026-12-11T19:32:11.0518Z",
+    "trace_id": "ca1b005d0b42e0bc5504dc90e7171169",
+    "answer": "",
+    "cache_from": "",
+    "replays": 0,
+    "accounted": 0,
+    "held": 0,
+    "duration_ms": 0,
+    "first_token_ms": null,
+    "attempts": [],
+    "spans": [
+      {
+        "name": "quota.admission",
+        "span_id": "767ac41302893db3",
+        "start_ms": 0,
+        "duration_ms": 0.099,
+        "outcome": "quota_limit"
+      }
+    ]
+  },
+  "privacy": "Prompt bodies, response text and authorization keys are excluded from this export.",
+  "accounting": "Quota units are local controls, not an upstream currency invoice."
+}

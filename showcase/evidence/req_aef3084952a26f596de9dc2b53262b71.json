@@ -1,0 +1,77 @@
+{
+  "receipt": {
+    "id": "req_aef3084952a26f596de9dc2b53262b71",
+    "project_id": "prj_2637744adfdb49f3bdc3ae27b7822547",
+    "project_name": "Streaming reliability lab",
+    "policy_version": 1,
+    "policy": {
+      "daily_units": 10000,
+      "max_output": 128,
+      "concurrent": 2,
+      "requests_per_minute": 120,
+      "timeout_ms": 20000,
+      "cache_seconds": 300,
+      "fallback": true
+    },
+    "state": "interrupted",
+    "reason": "The provider stream ended after content. No fallback was started and this response is not cached.",
+    "scenario": "interrupt",
+    "provider_kind": "mlx",
+    "input_hash": "67a7ab9ed06b10b4f4fc9ee67dc4b83749806cd41c6c68e5e61f3eceabfb60c7",
+    "input_bytes": 80,
+    "max_tokens": 96,
+    "started_at": "2026-12-11T19:32:10.744785Z",
+    "ended_at": "2026-12-11T19:32:10.771311Z",
+    "trace_id": "2f92915aa41960f054d6d02cca5bcefc",
+    "answer": "",
+    "cache_from": "",
+    "replays": 0,
+    "accounted": 304,
+    "held": 0,
+    "duration_ms": 26.525,
+    "first_token_ms": 20.722,
+    "attempts": [
+      {
+        "id": "att_cc96c58e2d048b71a6743846a5b313d2",
+        "number": 1,
+        "route": "primary",
+        "day": "2026-12-11",
+        "state": "failed",
+        "reserved": 304,
+        "accounted": 304,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "usage_known": false,
+        "http_status": 200,
+        "started_at": "2026-12-11T19:32:10.744785Z",
+        "ended_at": "2026-12-11T19:32:10.771165Z",
+        "note": "Unknown upstream usage: full reservation accounted."
+      }
+    ],
+    "spans": [
+      {
+        "name": "quota.admission",
+        "span_id": "f01f9be22acd2f6d",
+        "start_ms": 0,
+        "duration_ms": 0.16,
+        "outcome": "ok"
+      },
+      {
+        "name": "provider.primary",
+        "span_id": "95545178bbbaa2b7",
+        "start_ms": 0.214,
+        "duration_ms": 26.267,
+        "outcome": "partial_stream"
+      },
+      {
+        "name": "gateway.total",
+        "span_id": "344ee7edf229d0d7",
+        "start_ms": 0,
+        "duration_ms": 26.525,
+        "outcome": "interrupted"
+      }
+    ]
+  },
+  "privacy": "Prompt bodies, response text and authorization keys are excluded from this export.",
+  "accounting": "Quota units are local controls, not an upstream currency invoice."
+}

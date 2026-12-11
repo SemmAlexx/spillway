@@ -1,0 +1,13 @@
+import {execFileSync} from 'node:child_process';
+import {cpSync,writeFileSync,readFileSync} from 'node:fs';
+import {resolve,dirname} from 'node:path';
+import {fileURLToPath} from 'node:url';
+const root=resolve(dirname(fileURLToPath(import.meta.url)),'..');
+const out=resolve(root,'.artifacts/showcase-site');
+const snapshot=JSON.parse(readFileSync(resolve(root,'showcase/snapshot.json'),'utf8'));
+if(snapshot.workspace.provider.kind!=='mlx'||!snapshot.curation.read_only)throw Error('Expected curated actual native evidence.');
+execFileSync('npm',['run','build','--','--base','./','--outDir',out],{cwd:resolve(root,'frontend'),env:{...process.env,VITE_PUBLIC_SHOWCASE:'true'},stdio:'inherit'});
+cpSync(resolve(root,'showcase'),out,{recursive:true});
+for(const name of ['LICENSE','THIRD_PARTY_NOTICES.txt'])cpSync(resolve(root,name),resolve(out,name));
+writeFileSync(resolve(out,'.nojekyll'),'');
+console.log('Built read-only real-model evidence viewer. Full inference runs locally.');

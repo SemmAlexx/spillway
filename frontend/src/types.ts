@@ -1,0 +1,91 @@
+export type Policy = {
+  daily_units: number;
+  max_output: number;
+  concurrent: number;
+  requests_per_minute: number;
+  timeout_ms: number;
+  cache_seconds: number;
+  fallback: boolean;
+};
+export type Project = {
+  id: string;
+  name: string;
+  version: number;
+  key_revision: number;
+  policy: Policy;
+  suspended: string;
+  created_at: string;
+  used: number;
+  held: number;
+  active: number;
+};
+export type Attempt = {
+  id: string;
+  number: number;
+  route: string;
+  day: string;
+  state: string;
+  reserved: number;
+  accounted: number;
+  input_tokens: number;
+  output_tokens: number;
+  usage_known: boolean;
+  http_status: number;
+  started_at: string;
+  ended_at: string;
+  note: string;
+};
+export type Span = {
+  name: string;
+  span_id: string;
+  start_ms: number;
+  duration_ms: number;
+  outcome: string;
+};
+export type Receipt = {
+  id: string;
+  project_id: string;
+  project_name: string;
+  policy_version: number;
+  policy: Policy;
+  state: string;
+  reason: string;
+  scenario: string;
+  provider_kind: string;
+  input_hash: string;
+  input_bytes: number;
+  max_tokens: number;
+  started_at: string;
+  ended_at: string;
+  trace_id: string;
+  answer: string;
+  cache_from: string;
+  replays: number;
+  accounted: number;
+  held: number;
+  duration_ms: number;
+  first_token_ms: number | null;
+  attempts: Attempt[];
+  spans: Span[];
+};
+export type Audit = {
+  project_id: string;
+  action: string;
+  note: string;
+  at: string;
+  version: number;
+};
+export type Provider = {
+  ready: boolean;
+  kind: string;
+  model: string;
+  revision?: string;
+  boundary?: string;
+};
+export type Workspace = {
+  projects: Project[];
+  requests: Receipt[];
+  audit: Audit[];
+  provider: Provider;
+  version: string;
+};

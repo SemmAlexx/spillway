@@ -1,0 +1,63 @@
+{
+  "receipt": {
+    "id": "req_51aeab240112c586382b4eff9e85acca",
+    "project_id": "prj_2637744adfdb49f3bdc3ae27b7822547",
+    "project_name": "Streaming reliability lab",
+    "policy_version": 3,
+    "policy": {
+      "daily_units": 10000,
+      "max_output": 128,
+      "concurrent": 2,
+      "requests_per_minute": 120,
+      "timeout_ms": 20000,
+      "cache_seconds": 300,
+      "fallback": true
+    },
+    "state": "interrupted",
+    "reason": "Recovered after process restart. No upstream retry was started.",
+    "scenario": "slow",
+    "provider_kind": "mlx",
+    "input_hash": "d8f7cbfc186349fc3b3777dda28bf8b6bd3af793add03f4d1cc633aaf305844f",
+    "input_bytes": 80,
+    "max_tokens": 96,
+    "started_at": "2026-12-11T19:32:11.053951Z",
+    "ended_at": "2026-12-11T19:32:11.062687Z",
+    "trace_id": "e14cd03ef372df72439a18c6ca715cc8",
+    "answer": "",
+    "cache_from": "",
+    "replays": 0,
+    "accounted": 304,
+    "held": 0,
+    "duration_ms": 0,
+    "first_token_ms": null,
+    "attempts": [
+      {
+        "id": "att_e2d3216df6b5fbbe62582f864793725a",
+        "number": 1,
+        "route": "primary",
+        "day": "2026-12-11",
+        "state": "interrupted",
+        "reserved": 304,
+        "accounted": 304,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "usage_known": false,
+        "http_status": 0,
+        "started_at": "2026-12-11T19:32:11.053951Z",
+        "ended_at": "2026-12-11T19:32:11.062687Z",
+        "note": "Process restart: upstream outcome unknown; full reservation conservatively accounted."
+      }
+    ],
+    "spans": [
+      {
+        "name": "quota.admission",
+        "span_id": "2c9f9ece88370aa0",
+        "start_ms": 0,
+        "duration_ms": 0.112,
+        "outcome": "ok"
+      }
+    ]
+  },
+  "privacy": "Prompt bodies, response text and authorization keys are excluded from this export.",
+  "accounting": "Quota units are local controls, not an upstream currency invoice."
+}

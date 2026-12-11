@@ -1,0 +1,53 @@
+{
+  "receipt": {
+    "id": "req_9db157105519d39759d5bd18018d6d10",
+    "project_id": "prj_2637744adfdb49f3bdc3ae27b7822547",
+    "project_name": "Streaming reliability lab",
+    "policy_version": 1,
+    "policy": {
+      "daily_units": 10000,
+      "max_output": 128,
+      "concurrent": 2,
+      "requests_per_minute": 120,
+      "timeout_ms": 20000,
+      "cache_seconds": 300,
+      "fallback": true
+    },
+    "state": "completed",
+    "reason": "Served the earlier completed response from project cache; no upstream attempt.",
+    "scenario": "healthy",
+    "provider_kind": "mlx",
+    "input_hash": "d10b6345e8f8edf38a737cc10aef57382187f14f13fa8563238085076858c81c",
+    "input_bytes": 80,
+    "max_tokens": 96,
+    "started_at": "2026-12-11T19:32:10.586293Z",
+    "ended_at": "2026-12-11T19:32:10.587069Z",
+    "trace_id": "03a160b055456a32edc78185666b1953",
+    "answer": "",
+    "cache_from": "req_f7fe27fafdf2a6f6f56404163d0d50d0",
+    "replays": 0,
+    "accounted": 0,
+    "held": 0,
+    "duration_ms": 0.698,
+    "first_token_ms": null,
+    "attempts": [],
+    "spans": [
+      {
+        "name": "quota.admission",
+        "span_id": "1285b1412a6bb3c5",
+        "start_ms": 0,
+        "duration_ms": 0.482,
+        "outcome": "ok"
+      },
+      {
+        "name": "response.cache",
+        "span_id": "6358f75eb9d81bba",
+        "start_ms": 0.645,
+        "duration_ms": 0.053,
+        "outcome": "ok"
+      }
+    ]
+  },
+  "privacy": "Prompt bodies, response text and authorization keys are excluded from this export.",
+  "accounting": "Quota units are local controls, not an upstream currency invoice."
+}

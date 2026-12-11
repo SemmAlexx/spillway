@@ -1,0 +1,20 @@
+[
+  {
+    "package": "tokenizers",
+    "version": "0.23.3",
+    "url": "https://raw.githubusercontent.com/huggingface/tokenizers/v0.23.3/LICENSE",
+    "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+  },
+  {
+    "package": "kernels",
+    "version": "0.19.1",
+    "url": "https://raw.githubusercontent.com/huggingface/kernels/v0.19.1/LICENSE",
+    "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+  },
+  {
+    "package": "sentencepiece",
+    "version": "0.2.3",
+    "url": "https://raw.githubusercontent.com/google/sentencepiece/v0.2.3/LICENSE",
+    "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+  }
+]

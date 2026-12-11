@@ -1,0 +1,77 @@
+{
+  "receipt": {
+    "id": "req_91d5dd010da8723a47d64c7a7ebf25dd",
+    "project_id": "prj_2637744adfdb49f3bdc3ae27b7822547",
+    "project_name": "Streaming reliability lab",
+    "policy_version": 1,
+    "policy": {
+      "daily_units": 10000,
+      "max_output": 128,
+      "concurrent": 2,
+      "requests_per_minute": 120,
+      "timeout_ms": 20000,
+      "cache_seconds": 300,
+      "fallback": true
+    },
+    "state": "completed",
+    "reason": "Provider completed (stop).",
+    "scenario": "missing_usage",
+    "provider_kind": "mlx",
+    "input_hash": "5477be629a28ec8d77da9988e7d028f3bacba226af63c8f0f02b579a63aaa033",
+    "input_bytes": 80,
+    "max_tokens": 96,
+    "started_at": "2026-12-11T19:32:10.772126Z",
+    "ended_at": "2026-12-11T19:32:10.910084Z",
+    "trace_id": "bcefa77d9fcd1d52e78fb6063fe373a3",
+    "answer": "",
+    "cache_from": "",
+    "replays": 0,
+    "accounted": 304,
+    "held": 0,
+    "duration_ms": 137.958,
+    "first_token_ms": 20.105,
+    "attempts": [
+      {
+        "id": "att_57d41f7bec17dfd52742680128d1cdd5",
+        "number": 1,
+        "route": "primary",
+        "day": "2026-12-11",
+        "state": "completed",
+        "reserved": 304,
+        "accounted": 304,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "usage_known": false,
+        "http_status": 200,
+        "started_at": "2026-12-11T19:32:10.772126Z",
+        "ended_at": "2026-12-11T19:32:10.909978Z",
+        "note": "Completed without a usable token report; full reservation accounted."
+      }
+    ],
+    "spans": [
+      {
+        "name": "quota.admission",
+        "span_id": "972160eab7b8f114",
+        "start_ms": 0,
+        "duration_ms": 0.123,
+        "outcome": "ok"
+      },
+      {
+        "name": "provider.primary",
+        "span_id": "7b1b7dd42435e280",
+        "start_ms": 0.182,
+        "duration_ms": 137.737,
+        "outcome": "ok"
+      },
+      {
+        "name": "gateway.total",
+        "span_id": "4fcb5249fcb92bab",
+        "start_ms": 0,
+        "duration_ms": 137.958,
+        "outcome": "completed"
+      }
+    ]
+  },
+  "privacy": "Prompt bodies, response text and authorization keys are excluded from this export.",
+  "accounting": "Quota units are local controls, not an upstream currency invoice."
+}

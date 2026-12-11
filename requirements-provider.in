@@ -1,0 +1,4 @@
+# Optional native Apple Silicon adapter only. Go gateway itself needs no Python packages.
+fastapi==0.167.0
+uvicorn==0.56.0
+mlx-lm==0.32.2

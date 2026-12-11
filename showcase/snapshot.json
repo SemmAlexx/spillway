@@ -1,0 +1,1195 @@
+{
+  "workspace": {
+    "audit": [
+      {
+        "project_id": "prj_2637744adfdb49f3bdc3ae27b7822547",
+        "action": "policy_reviewed",
+        "note": "Native audit: reviewed cache and retry accounting.",
+        "at": "2026-12-11T19:32:11.05247Z",
+        "version": 3
+      },
+      {
+        "project_id": "prj_872a39c948949c902d496f44f308a9ca",
+        "action": "created",
+        "note": "Local project and initial key created.",
+        "at": "2026-12-11T19:32:11.051519Z",
+        "version": 1
+      },
+      {
+        "project_id": "prj_2637744adfdb49f3bdc3ae27b7822547",
+        "action": "key_rotated",
+        "note": "Native audit: verify revocation of the earlier client key.",
+        "at": "2026-12-11T19:32:11.050617Z",
+        "version": 2
+      },
+      {
+        "project_id": "prj_2637744adfdb49f3bdc3ae27b7822547",
+        "action": "created",
+        "note": "Local project and initial key created.",
+        "at": "2026-12-11T19:32:09.210621Z",
+        "version": 1
+      }
+    ],
+    "projects": [
+      {
+        "id": "prj_2637744adfdb49f3bdc3ae27b7822547",
+        "name": "Streaming reliability lab",
+        "version": 3,
+        "key_revision": 2,
+        "policy": {
+          "daily_units": 10000,
+          "max_output": 128,
+          "concurrent": 2,
+          "requests_per_minute": 120,
+          "timeout_ms": 20000,
+          "cache_seconds": 300,
+          "fallback": true
+        },
+        "suspended": "",
+        "created_at": "2026-12-11T19:32:09.210591Z",
+        "used": 1721,
+        "held": 0,
+        "active": 0
+      },
+      {
+        "id": "prj_872a39c948949c902d496f44f308a9ca",
+        "name": "Admission boundary",
+        "version": 1,
+        "key_revision": 1,
+        "policy": {
+          "daily_units": 100,
+          "max_output": 128,
+          "concurrent": 2,
+          "requests_per_minute": 120,
+          "timeout_ms": 20000,
+          "cache_seconds": 300,
+          "fallback": true
+        },
+        "suspended": "",
+        "created_at": "2026-12-11T19:32:11.051507Z",
+        "used": 0,
+        "held": 0,
+        "active": 0
+      }
+    ],
+    "provider": {
+      "boundary": "One local model, primary/fallback paths on the same process; not independent-provider HA.",
+      "kind": "mlx",
+      "model": "mlx-community/Qwen3-1.7B-4bit",
+      "ready": true,
+      "revision": "3b1b1768f8f8cf8351c712464f906e86c2b8269e"
+    },
+    "requests": [
+      {
+        "id": "req_51aeab240112c586382b4eff9e85acca",
+        "project_id": "prj_2637744adfdb49f3bdc3ae27b7822547",
+        "project_name": "Streaming reliability lab",
+        "policy_version": 3,
+        "policy": {
+          "daily_units": 10000,
+          "max_output": 128,
+          "concurrent": 2,
+          "requests_per_minute": 120,
+          "timeout_ms": 20000,
+          "cache_seconds": 300,
+          "fallback": true
+        },
+        "state": "interrupted",
+        "reason": "Recovered after process restart. No upstream retry was started.",
+        "scenario": "slow",
+        "provider_kind": "mlx",
+        "input_hash": "d8f7cbfc186349fc3b3777dda28bf8b6bd3af793add03f4d1cc633aaf305844f",
+        "input_bytes": 80,
+        "max_tokens": 96,
+        "started_at": "2026-12-11T19:32:11.053951Z",
+        "ended_at": "2026-12-11T19:32:11.062687Z",
+        "trace_id": "e14cd03ef372df72439a18c6ca715cc8",
+        "answer": "",
+        "cache_from": "",
+        "replays": 0,
+        "accounted": 304,
+        "held": 0,
+        "duration_ms": 0,
+        "first_token_ms": null,
+        "attempts": [],
+        "spans": [
+          {
+            "name": "quota.admission",
+            "span_id": "2c9f9ece88370aa0",
+            "start_ms": 0,
+            "duration_ms": 0.112,
+            "outcome": "ok"
+          }
+        ]
+      },
+      {
+        "id": "req_7d57b0c11db25846dae8a93e5d214051",
+        "project_id": "prj_2637744adfdb49f3bdc3ae27b7822547",
+        "project_name": "Streaming reliability lab",
+        "policy_version": 3,
+        "policy": {
+          "daily_units": 10000,
+          "max_output": 128,
+          "concurrent": 2,
+          "requests_per_minute": 120,
+          "timeout_ms": 20000,
+          "cache_seconds": 300,
+          "fallback": true
+        },
+        "state": "cancelled",
+        "reason": "Client stopped the stream. Unknown usage was conservatively accounted.",
+        "scenario": "slow",
+        "provider_kind": "mlx",
+        "input_hash": "d8f7cbfc186349fc3b3777dda28bf8b6bd3af793add03f4d1cc633aaf305844f",
+        "input_bytes": 80,
+        "max_tokens": 96,
+        "started_at": "2026-12-11T19:32:11.052999Z",
+        "ended_at": "2026-12-11T19:32:11.05334Z",
+        "trace_id": "7349f5856fb81211cdbf0635fce66c19",
+        "answer": "",
+        "cache_from": "",
+        "replays": 0,
+        "accounted": 304,
+        "held": 0,
+        "duration_ms": 0.341,
+        "first_token_ms": null,
+        "attempts": [],
+        "spans": [
+          {
+            "name": "quota.admission",
+            "span_id": "366ed7e0450696da",
+            "start_ms": 0,
+            "duration_ms": 0.111,
+            "outcome": "ok"
+          },
+          {
+            "name": "provider.primary",
+            "span_id": "73e3e2d0bf7d5035",
+            "start_ms": 0.161,
+            "duration_ms": 0.156,
+            "outcome": "upstream_error"
+          },
+          {
+            "name": "gateway.total",
+            "span_id": "c2310547c8ab4273",
+            "start_ms": 0,
+            "duration_ms": 0.341,
+            "outcome": "cancelled"
+          }
+        ]
+      },
+      {
+        "id": "req_c50c3e416a2a01a2f1ebf9e90dc49a33",
+        "project_id": "prj_872a39c948949c902d496f44f308a9ca",
+        "project_name": "Admission boundary",
+        "policy_version": 1,
+        "policy": {
+          "daily_units": 100,
+          "max_output": 128,
+          "concurrent": 2,
+          "requests_per_minute": 120,
+          "timeout_ms": 20000,
+          "cache_seconds": 300,
+          "fallback": true
+        },
+        "state": "blocked",
+        "reason": "This request's conservative reservation would exceed the current UTC day's available quota.",
+        "scenario": "healthy",
+        "provider_kind": "mlx",
+        "input_hash": "d10b6345e8f8edf38a737cc10aef57382187f14f13fa8563238085076858c81c",
+        "input_bytes": 80,
+        "max_tokens": 96,
+        "started_at": "2026-12-11T19:32:11.0518Z",
+        "ended_at": "2026-12-11T19:32:11.0518Z",
+        "trace_id": "ca1b005d0b42e0bc5504dc90e7171169",
+        "answer": "",
+        "cache_from": "",
+        "replays": 0,
+        "accounted": 0,
+        "held": 0,
+        "duration_ms": 0,
+        "first_token_ms": null,
+        "attempts": [],
+        "spans": [
+          {
+            "name": "quota.admission",
+            "span_id": "767ac41302893db3",
+            "start_ms": 0,
+            "duration_ms": 0.099,
+            "outcome": "quota_limit"
+          }
+        ]
+      },
+      {
+        "id": "req_1093c17337eb2d15a6e52de6728eb599",
+        "project_id": "prj_2637744adfdb49f3bdc3ae27b7822547",
+        "project_name": "Streaming reliability lab",
+        "policy_version": 1,
+        "policy": {
+          "daily_units": 10000,
+          "max_output": 128,
+          "concurrent": 2,
+          "requests_per_minute": 120,
+          "timeout_ms": 20000,
+          "cache_seconds": 300,
+          "fallback": true
+        },
+        "state": "completed",
+        "reason": "Provider completed (stop).",
+        "scenario": "healthy",
+        "provider_kind": "mlx",
+        "input_hash": "d10b6345e8f8edf38a737cc10aef57382187f14f13fa8563238085076858c81c",
+        "input_bytes": 80,
+        "max_tokens": 96,
+        "started_at": "2026-12-11T19:32:10.910906Z",
+        "ended_at": "2026-12-11T19:32:11.048622Z",
+        "trace_id": "20604173f47962d799413cfdae3af68f",
+        "answer": "",
+        "cache_from": "",
+        "replays": 1,
+        "accounted": 67,
+        "held": 0,
+        "duration_ms": 137.716,
+        "first_token_ms": 19.887,
+        "attempts": [],
+        "spans": [
+          {
+            "name": "quota.admission",
+            "span_id": "3c51931d6ebcc6b0",
+            "start_ms": 0,
+            "duration_ms": 0.147,
+            "outcome": "ok"
+          },
+          {
+            "name": "provider.primary",
+            "span_id": "9bc25bd6d4d2c19b",
+            "start_ms": 0.203,
+            "duration_ms": 137.485,
+            "outcome": "ok"
+          },
+          {
+            "name": "gateway.total",
+            "span_id": "dfec7bbe8708f613",
+            "start_ms": 0,
+            "duration_ms": 137.716,
+            "outcome": "completed"
+          }
+        ]
+      },
+      {
+        "id": "req_91d5dd010da8723a47d64c7a7ebf25dd",
+        "project_id": "prj_2637744adfdb49f3bdc3ae27b7822547",
+        "project_name": "Streaming reliability lab",
+        "policy_version": 1,
+        "policy": {
+          "daily_units": 10000,
+          "max_output": 128,
+          "concurrent": 2,
+          "requests_per_minute": 120,
+          "timeout_ms": 20000,
+          "cache_seconds": 300,
+          "fallback": true
+        },
+        "state": "completed",
+        "reason": "Provider completed (stop).",
+        "scenario": "missing_usage",
+        "provider_kind": "mlx",
+        "input_hash": "5477be629a28ec8d77da9988e7d028f3bacba226af63c8f0f02b579a63aaa033",
+        "input_bytes": 80,
+        "max_tokens": 96,
+        "started_at": "2026-12-11T19:32:10.772126Z",
+        "ended_at": "2026-12-11T19:32:10.910084Z",
+        "trace_id": "bcefa77d9fcd1d52e78fb6063fe373a3",
+        "answer": "",
+        "cache_from": "",
+        "replays": 0,
+        "accounted": 304,
+        "held": 0,
+        "duration_ms": 137.958,
+        "first_token_ms": 20.105,
+        "attempts": [],
+        "spans": [
+          {
+            "name": "quota.admission",
+            "span_id": "972160eab7b8f114",
+            "start_ms": 0,
+            "duration_ms": 0.123,
+            "outcome": "ok"
+          },
+          {
+            "name": "provider.primary",
+            "span_id": "7b1b7dd42435e280",
+            "start_ms": 0.182,
+            "duration_ms": 137.737,
+            "outcome": "ok"
+          },
+          {
+            "name": "gateway.total",
+            "span_id": "4fcb5249fcb92bab",
+            "start_ms": 0,
+            "duration_ms": 137.958,
+            "outcome": "completed"
+          }
+        ]
+      },
+      {
+        "id": "req_aef3084952a26f596de9dc2b53262b71",
+        "project_id": "prj_2637744adfdb49f3bdc3ae27b7822547",
+        "project_name": "Streaming reliability lab",
+        "policy_version": 1,
+        "policy": {
+          "daily_units": 10000,
+          "max_output": 128,
+          "concurrent": 2,
+          "requests_per_minute": 120,
+          "timeout_ms": 20000,
+          "cache_seconds": 300,
+          "fallback": true
+        },
+        "state": "interrupted",
+        "reason": "The provider stream ended after content. No fallback was started and this response is not cached.",
+        "scenario": "interrupt",
+        "provider_kind": "mlx",
+        "input_hash": "67a7ab9ed06b10b4f4fc9ee67dc4b83749806cd41c6c68e5e61f3eceabfb60c7",
+        "input_bytes": 80,
+        "max_tokens": 96,
+        "started_at": "2026-12-11T19:32:10.744785Z",
+        "ended_at": "2026-12-11T19:32:10.771311Z",
+        "trace_id": "2f92915aa41960f054d6d02cca5bcefc",
+        "answer": "",
+        "cache_from": "",
+        "replays": 0,
+        "accounted": 304,
+        "held": 0,
+        "duration_ms": 26.525,
+        "first_token_ms": 20.722,
+        "attempts": [],
+        "spans": [
+          {
+            "name": "quota.admission",
+            "span_id": "f01f9be22acd2f6d",
+            "start_ms": 0,
+            "duration_ms": 0.16,
+            "outcome": "ok"
+          },
+          {
+            "name": "provider.primary",
+            "span_id": "95545178bbbaa2b7",
+            "start_ms": 0.214,
+            "duration_ms": 26.267,
+            "outcome": "partial_stream"
+          },
+          {
+            "name": "gateway.total",
+            "span_id": "344ee7edf229d0d7",
+            "start_ms": 0,
+            "duration_ms": 26.525,
+            "outcome": "interrupted"
+          }
+        ]
+      },
+      {
+        "id": "req_76b95e44925f9d37d9059f604b471c2d",
+        "project_id": "prj_2637744adfdb49f3bdc3ae27b7822547",
+        "project_name": "Streaming reliability lab",
+        "policy_version": 1,
+        "policy": {
+          "daily_units": 10000,
+          "max_output": 128,
+          "concurrent": 2,
+          "requests_per_minute": 120,
+          "timeout_ms": 20000,
+          "cache_seconds": 300,
+          "fallback": true
+        },
+        "state": "completed",
+        "reason": "Provider completed (stop).",
+        "scenario": "unavailable",
+        "provider_kind": "mlx",
+        "input_hash": "1b71ff6063b0234162e45fc3cb657847170dd43630818cd71de4684f772bd951",
+        "input_bytes": 80,
+        "max_tokens": 96,
+        "started_at": "2026-12-11T19:32:10.588554Z",
+        "ended_at": "2026-12-11T19:32:10.743874Z",
+        "trace_id": "96c73d61f0dd72c13e91c08d11b0509e",
+        "answer": "",
+        "cache_from": "",
+        "replays": 0,
+        "accounted": 371,
+        "held": 0,
+        "duration_ms": 155.32,
+        "first_token_ms": 38.332,
+        "attempts": [],
+        "spans": [
+          {
+            "name": "quota.admission",
+            "span_id": "6efcd3d0cde70ddb",
+            "start_ms": 0,
+            "duration_ms": 0.295,
+            "outcome": "ok"
+          },
+          {
+            "name": "provider.primary",
+            "span_id": "94cf9bc8423fee17",
+            "start_ms": 0.415,
+            "duration_ms": 0.961,
+            "outcome": "upstream_error"
+          },
+          {
+            "name": "quota.fallback_reservation",
+            "span_id": "3d34fb6b5e7396c8",
+            "start_ms": 1.465,
+            "duration_ms": 0.173,
+            "outcome": "ok"
+          },
+          {
+            "name": "provider.fallback",
+            "span_id": "17b8802731e7503f",
+            "start_ms": 1.727,
+            "duration_ms": 153.561,
+            "outcome": "ok"
+          },
+          {
+            "name": "gateway.total",
+            "span_id": "3edb9fa2df804f37",
+            "start_ms": 0,
+            "duration_ms": 155.32,
+            "outcome": "completed"
+          }
+        ]
+      },
+      {
+        "id": "req_9db157105519d39759d5bd18018d6d10",
+        "project_id": "prj_2637744adfdb49f3bdc3ae27b7822547",
+        "project_name": "Streaming reliability lab",
+        "policy_version": 1,
+        "policy": {
+          "daily_units": 10000,
+          "max_output": 128,
+          "concurrent": 2,
+          "requests_per_minute": 120,
+          "timeout_ms": 20000,
+          "cache_seconds": 300,
+          "fallback": true
+        },
+        "state": "completed",
+        "reason": "Served the earlier completed response from project cache; no upstream attempt.",
+        "scenario": "healthy",
+        "provider_kind": "mlx",
+        "input_hash": "d10b6345e8f8edf38a737cc10aef57382187f14f13fa8563238085076858c81c",
+        "input_bytes": 80,
+        "max_tokens": 96,
+        "started_at": "2026-12-11T19:32:10.586293Z",
+        "ended_at": "2026-12-11T19:32:10.587069Z",
+        "trace_id": "03a160b055456a32edc78185666b1953",
+        "answer": "",
+        "cache_from": "req_f7fe27fafdf2a6f6f56404163d0d50d0",
+        "replays": 0,
+        "accounted": 0,
+        "held": 0,
+        "duration_ms": 0.698,
+        "first_token_ms": null,
+        "attempts": [],
+        "spans": [
+          {
+            "name": "quota.admission",
+            "span_id": "1285b1412a6bb3c5",
+            "start_ms": 0,
+            "duration_ms": 0.482,
+            "outcome": "ok"
+          },
+          {
+            "name": "response.cache",
+            "span_id": "6358f75eb9d81bba",
+            "start_ms": 0.645,
+            "duration_ms": 0.053,
+            "outcome": "ok"
+          }
+        ]
+      },
+      {
+        "id": "req_f7fe27fafdf2a6f6f56404163d0d50d0",
+        "project_id": "prj_2637744adfdb49f3bdc3ae27b7822547",
+        "project_name": "Streaming reliability lab",
+        "policy_version": 1,
+        "policy": {
+          "daily_units": 10000,
+          "max_output": 128,
+          "concurrent": 2,
+          "requests_per_minute": 120,
+          "timeout_ms": 20000,
+          "cache_seconds": 300,
+          "fallback": true
+        },
+        "state": "completed",
+        "reason": "Provider completed (stop).",
+        "scenario": "healthy",
+        "provider_kind": "mlx",
+        "input_hash": "d10b6345e8f8edf38a737cc10aef57382187f14f13fa8563238085076858c81c",
+        "input_bytes": 80,
+        "max_tokens": 96,
+        "started_at": "2026-12-11T19:32:09.211005Z",
+        "ended_at": "2026-12-11T19:32:09.380172Z",
+        "trace_id": "7ba1fb89aade4fabd13f1d677e8ae2eb",
+        "answer": "",
+        "cache_from": "",
+        "replays": 0,
+        "accounted": 67,
+        "held": 0,
+        "duration_ms": 169.166,
+        "first_token_ms": 47.092,
+        "attempts": [],
+        "spans": [
+          {
+            "name": "quota.admission",
+            "span_id": "3f909a8ee898dea4",
+            "start_ms": 0,
+            "duration_ms": 0.318,
+            "outcome": "ok"
+          },
+          {
+            "name": "provider.primary",
+            "span_id": "5bdcaf8550942810",
+            "start_ms": 0.389,
+            "duration_ms": 168.734,
+            "outcome": "ok"
+          },
+          {
+            "name": "gateway.total",
+            "span_id": "b49db378553489e7",
+            "start_ms": 0,
+            "duration_ms": 169.166,
+            "outcome": "completed"
+          }
+        ]
+      }
+    ],
+    "version": "1.0.0"
+  },
+  "receipts": {
+    "req_51aeab240112c586382b4eff9e85acca": {
+      "id": "req_51aeab240112c586382b4eff9e85acca",
+      "project_id": "prj_2637744adfdb49f3bdc3ae27b7822547",
+      "project_name": "Streaming reliability lab",
+      "policy_version": 3,
+      "policy": {
+        "daily_units": 10000,
+        "max_output": 128,
+        "concurrent": 2,
+        "requests_per_minute": 120,
+        "timeout_ms": 20000,
+        "cache_seconds": 300,
+        "fallback": true
+      },
+      "state": "interrupted",
+      "reason": "Recovered after process restart. No upstream retry was started.",
+      "scenario": "slow",
+      "provider_kind": "mlx",
+      "input_hash": "d8f7cbfc186349fc3b3777dda28bf8b6bd3af793add03f4d1cc633aaf305844f",
+      "input_bytes": 80,
+      "max_tokens": 96,
+      "started_at": "2026-12-11T19:32:11.053951Z",
+      "ended_at": "2026-12-11T19:32:11.062687Z",
+      "trace_id": "e14cd03ef372df72439a18c6ca715cc8",
+      "answer": "",
+      "cache_from": "",
+      "replays": 0,
+      "accounted": 304,
+      "held": 0,
+      "duration_ms": 0,
+      "first_token_ms": null,
+      "attempts": [
+        {
+          "id": "att_e2d3216df6b5fbbe62582f864793725a",
+          "number": 1,
+          "route": "primary",
+          "day": "2026-12-11",
+          "state": "interrupted",
+          "reserved": 304,
+          "accounted": 304,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "usage_known": false,
+          "http_status": 0,
+          "started_at": "2026-12-11T19:32:11.053951Z",
+          "ended_at": "2026-12-11T19:32:11.062687Z",
+          "note": "Process restart: upstream outcome unknown; full reservation conservatively accounted."
+        }
+      ],
+      "spans": [
+        {
+          "name": "quota.admission",
+          "span_id": "2c9f9ece88370aa0",
+          "start_ms": 0,
+          "duration_ms": 0.112,
+          "outcome": "ok"
+        }
+      ]
+    },
+    "req_7d57b0c11db25846dae8a93e5d214051": {
+      "id": "req_7d57b0c11db25846dae8a93e5d214051",
+      "project_id": "prj_2637744adfdb49f3bdc3ae27b7822547",
+      "project_name": "Streaming reliability lab",
+      "policy_version": 3,
+      "policy": {
+        "daily_units": 10000,
+        "max_output": 128,
+        "concurrent": 2,
+        "requests_per_minute": 120,
+        "timeout_ms": 20000,
+        "cache_seconds": 300,
+        "fallback": true
+      },
+      "state": "cancelled",
+      "reason": "Client stopped the stream. Unknown usage was conservatively accounted.",
+      "scenario": "slow",
+      "provider_kind": "mlx",
+      "input_hash": "d8f7cbfc186349fc3b3777dda28bf8b6bd3af793add03f4d1cc633aaf305844f",
+      "input_bytes": 80,
+      "max_tokens": 96,
+      "started_at": "2026-12-11T19:32:11.052999Z",
+      "ended_at": "2026-12-11T19:32:11.05334Z",
+      "trace_id": "7349f5856fb81211cdbf0635fce66c19",
+      "answer": "",
+      "cache_from": "",
+      "replays": 0,
+      "accounted": 304,
+      "held": 0,
+      "duration_ms": 0.341,
+      "first_token_ms": null,
+      "attempts": [
+        {
+          "id": "att_4d696d2b0c2c2ccb1094a892ea887270",
+          "number": 1,
+          "route": "primary",
+          "day": "2026-12-11",
+          "state": "failed",
+          "reserved": 304,
+          "accounted": 304,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "usage_known": false,
+          "http_status": 0,
+          "started_at": "2026-12-11T19:32:11.052999Z",
+          "ended_at": "2026-12-11T19:32:11.053272Z",
+          "note": "Unknown upstream usage: full reservation accounted."
+        }
+      ],
+      "spans": [
+        {
+          "name": "quota.admission",
+          "span_id": "366ed7e0450696da",
+          "start_ms": 0,
+          "duration_ms": 0.111,
+          "outcome": "ok"
+        },
+        {
+          "name": "provider.primary",
+          "span_id": "73e3e2d0bf7d5035",
+          "start_ms": 0.161,
+          "duration_ms": 0.156,
+          "outcome": "upstream_error"
+        },
+        {
+          "name": "gateway.total",
+          "span_id": "c2310547c8ab4273",
+          "start_ms": 0,
+          "duration_ms": 0.341,
+          "outcome": "cancelled"
+        }
+      ]
+    },
+    "req_c50c3e416a2a01a2f1ebf9e90dc49a33": {
+      "id": "req_c50c3e416a2a01a2f1ebf9e90dc49a33",
+      "project_id": "prj_872a39c948949c902d496f44f308a9ca",
+      "project_name": "Admission boundary",
+      "policy_version": 1,
+      "policy": {
+        "daily_units": 100,
+        "max_output": 128,
+        "concurrent": 2,
+        "requests_per_minute": 120,
+        "timeout_ms": 20000,
+        "cache_seconds": 300,
+        "fallback": true
+      },
+      "state": "blocked",
+      "reason": "This request's conservative reservation would exceed the current UTC day's available quota.",
+      "scenario": "healthy",
+      "provider_kind": "mlx",
+      "input_hash": "d10b6345e8f8edf38a737cc10aef57382187f14f13fa8563238085076858c81c",
+      "input_bytes": 80,
+      "max_tokens": 96,
+      "started_at": "2026-12-11T19:32:11.0518Z",
+      "ended_at": "2026-12-11T19:32:11.0518Z",
+      "trace_id": "ca1b005d0b42e0bc5504dc90e7171169",
+      "answer": "",
+      "cache_from": "",
+      "replays": 0,
+      "accounted": 0,
+      "held": 0,
+      "duration_ms": 0,
+      "first_token_ms": null,
+      "attempts": [],
+      "spans": [
+        {
+          "name": "quota.admission",
+          "span_id": "767ac41302893db3",
+          "start_ms": 0,
+          "duration_ms": 0.099,
+          "outcome": "quota_limit"
+        }
+      ]
+    },
+    "req_1093c17337eb2d15a6e52de6728eb599": {
+      "id": "req_1093c17337eb2d15a6e52de6728eb599",
+      "project_id": "prj_2637744adfdb49f3bdc3ae27b7822547",
+      "project_name": "Streaming reliability lab",
+      "policy_version": 1,
+      "policy": {
+        "daily_units": 10000,
+        "max_output": 128,
+        "concurrent": 2,
+        "requests_per_minute": 120,
+        "timeout_ms": 20000,
+        "cache_seconds": 300,
+        "fallback": true
+      },
+      "state": "completed",
+      "reason": "Provider completed (stop).",
+      "scenario": "healthy",
+      "provider_kind": "mlx",
+      "input_hash": "d10b6345e8f8edf38a737cc10aef57382187f14f13fa8563238085076858c81c",
+      "input_bytes": 80,
+      "max_tokens": 96,
+      "started_at": "2026-12-11T19:32:10.910906Z",
+      "ended_at": "2026-12-11T19:32:11.048622Z",
+      "trace_id": "20604173f47962d799413cfdae3af68f",
+      "answer": "Retrying after streamed content can mix two answers because the first answer may have already been delivered, and the second answer is being streamed, leading to confusion or overlap in the user's experience.",
+      "cache_from": "",
+      "replays": 1,
+      "accounted": 67,
+      "held": 0,
+      "duration_ms": 137.716,
+      "first_token_ms": 19.887,
+      "attempts": [
+        {
+          "id": "att_e261a73a3bc3ab5c3d74363a03b18443",
+          "number": 1,
+          "route": "primary",
+          "day": "2026-12-11",
+          "state": "completed",
+          "reserved": 304,
+          "accounted": 67,
+          "input_tokens": 28,
+          "output_tokens": 39,
+          "usage_known": true,
+          "http_status": 200,
+          "started_at": "2026-12-11T19:32:10.910906Z",
+          "ended_at": "2026-12-11T19:32:11.048519Z",
+          "note": "Settled against provider-reported token usage."
+        }
+      ],
+      "spans": [
+        {
+          "name": "quota.admission",
+          "span_id": "3c51931d6ebcc6b0",
+          "start_ms": 0,
+          "duration_ms": 0.147,
+          "outcome": "ok"
+        },
+        {
+          "name": "provider.primary",
+          "span_id": "9bc25bd6d4d2c19b",
+          "start_ms": 0.203,
+          "duration_ms": 137.485,
+          "outcome": "ok"
+        },
+        {
+          "name": "gateway.total",
+          "span_id": "dfec7bbe8708f613",
+          "start_ms": 0,
+          "duration_ms": 137.716,
+          "outcome": "completed"
+        }
+      ]
+    },
+    "req_91d5dd010da8723a47d64c7a7ebf25dd": {
+      "id": "req_91d5dd010da8723a47d64c7a7ebf25dd",
+      "project_id": "prj_2637744adfdb49f3bdc3ae27b7822547",
+      "project_name": "Streaming reliability lab",
+      "policy_version": 1,
+      "policy": {
+        "daily_units": 10000,
+        "max_output": 128,
+        "concurrent": 2,
+        "requests_per_minute": 120,
+        "timeout_ms": 20000,
+        "cache_seconds": 300,
+        "fallback": true
+      },
+      "state": "completed",
+      "reason": "Provider completed (stop).",
+      "scenario": "missing_usage",
+      "provider_kind": "mlx",
+      "input_hash": "5477be629a28ec8d77da9988e7d028f3bacba226af63c8f0f02b579a63aaa033",
+      "input_bytes": 80,
+      "max_tokens": 96,
+      "started_at": "2026-12-11T19:32:10.772126Z",
+      "ended_at": "2026-12-11T19:32:10.910084Z",
+      "trace_id": "bcefa77d9fcd1d52e78fb6063fe373a3",
+      "answer": "Retrying after streamed content can mix two answers because the first answer may have already been delivered, and the second answer is being streamed, leading to confusion or overlap in the user's experience.",
+      "cache_from": "",
+      "replays": 0,
+      "accounted": 304,
+      "held": 0,
+      "duration_ms": 137.958,
+      "first_token_ms": 20.105,
+      "attempts": [
+        {
+          "id": "att_57d41f7bec17dfd52742680128d1cdd5",
+          "number": 1,
+          "route": "primary",
+          "day": "2026-12-11",
+          "state": "completed",
+          "reserved": 304,
+          "accounted": 304,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "usage_known": false,
+          "http_status": 200,
+          "started_at": "2026-12-11T19:32:10.772126Z",
+          "ended_at": "2026-12-11T19:32:10.909978Z",
+          "note": "Completed without a usable token report; full reservation accounted."
+        }
+      ],
+      "spans": [
+        {
+          "name": "quota.admission",
+          "span_id": "972160eab7b8f114",
+          "start_ms": 0,
+          "duration_ms": 0.123,
+          "outcome": "ok"
+        },
+        {
+          "name": "provider.primary",
+          "span_id": "7b1b7dd42435e280",
+          "start_ms": 0.182,
+          "duration_ms": 137.737,
+          "outcome": "ok"
+        },
+        {
+          "name": "gateway.total",
+          "span_id": "4fcb5249fcb92bab",
+          "start_ms": 0,
+          "duration_ms": 137.958,
+          "outcome": "completed"
+        }
+      ]
+    },
+    "req_aef3084952a26f596de9dc2b53262b71": {
+      "id": "req_aef3084952a26f596de9dc2b53262b71",
+      "project_id": "prj_2637744adfdb49f3bdc3ae27b7822547",
+      "project_name": "Streaming reliability lab",
+      "policy_version": 1,
+      "policy": {
+        "daily_units": 10000,
+        "max_output": 128,
+        "concurrent": 2,
+        "requests_per_minute": 120,
+        "timeout_ms": 20000,
+        "cache_seconds": 300,
+        "fallback": true
+      },
+      "state": "interrupted",
+      "reason": "The provider stream ended after content. No fallback was started and this response is not cached.",
+      "scenario": "interrupt",
+      "provider_kind": "mlx",
+      "input_hash": "67a7ab9ed06b10b4f4fc9ee67dc4b83749806cd41c6c68e5e61f3eceabfb60c7",
+      "input_bytes": 80,
+      "max_tokens": 96,
+      "started_at": "2026-12-11T19:32:10.744785Z",
+      "ended_at": "2026-12-11T19:32:10.771311Z",
+      "trace_id": "2f92915aa41960f054d6d02cca5bcefc",
+      "answer": "Retrying",
+      "cache_from": "",
+      "replays": 0,
+      "accounted": 304,
+      "held": 0,
+      "duration_ms": 26.525,
+      "first_token_ms": 20.722,
+      "attempts": [
+        {
+          "id": "att_cc96c58e2d048b71a6743846a5b313d2",
+          "number": 1,
+          "route": "primary",
+          "day": "2026-12-11",
+          "state": "failed",
+          "reserved": 304,
+          "accounted": 304,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "usage_known": false,
+          "http_status": 200,
+          "started_at": "2026-12-11T19:32:10.744785Z",
+          "ended_at": "2026-12-11T19:32:10.771165Z",
+          "note": "Unknown upstream usage: full reservation accounted."
+        }
+      ],
+      "spans": [
+        {
+          "name": "quota.admission",
+          "span_id": "f01f9be22acd2f6d",
+          "start_ms": 0,
+          "duration_ms": 0.16,
+          "outcome": "ok"
+        },
+        {
+          "name": "provider.primary",
+          "span_id": "95545178bbbaa2b7",
+          "start_ms": 0.214,
+          "duration_ms": 26.267,
+          "outcome": "partial_stream"
+        },
+        {
+          "name": "gateway.total",
+          "span_id": "344ee7edf229d0d7",
+          "start_ms": 0,
+          "duration_ms": 26.525,
+          "outcome": "interrupted"
+        }
+      ]
+    },
+    "req_76b95e44925f9d37d9059f604b471c2d": {
+      "id": "req_76b95e44925f9d37d9059f604b471c2d",
+      "project_id": "prj_2637744adfdb49f3bdc3ae27b7822547",
+      "project_name": "Streaming reliability lab",
+      "policy_version": 1,
+      "policy": {
+        "daily_units": 10000,
+        "max_output": 128,
+        "concurrent": 2,
+        "requests_per_minute": 120,
+        "timeout_ms": 20000,
+        "cache_seconds": 300,
+        "fallback": true
+      },
+      "state": "completed",
+      "reason": "Provider completed (stop).",
+      "scenario": "unavailable",
+      "provider_kind": "mlx",
+      "input_hash": "1b71ff6063b0234162e45fc3cb657847170dd43630818cd71de4684f772bd951",
+      "input_bytes": 80,
+      "max_tokens": 96,
+      "started_at": "2026-12-11T19:32:10.588554Z",
+      "ended_at": "2026-12-11T19:32:10.743874Z",
+      "trace_id": "96c73d61f0dd72c13e91c08d11b0509e",
+      "answer": "Retrying after streamed content can mix two answers because the first answer may have already been delivered, and the second answer is being streamed, leading to confusion or overlap in the user's experience.",
+      "cache_from": "",
+      "replays": 0,
+      "accounted": 371,
+      "held": 0,
+      "duration_ms": 155.32,
+      "first_token_ms": 38.332,
+      "attempts": [
+        {
+          "id": "att_5874082c92fb810266a9a102d5581e10",
+          "number": 1,
+          "route": "primary",
+          "day": "2026-12-11",
+          "state": "failed",
+          "reserved": 304,
+          "accounted": 304,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "usage_known": false,
+          "http_status": 503,
+          "started_at": "2026-12-11T19:32:10.588554Z",
+          "ended_at": "2026-12-11T19:32:10.589718Z",
+          "note": "Unknown upstream usage: full reservation accounted."
+        },
+        {
+          "id": "att_a460fa24993d66cb50c5a54f3a8085a7",
+          "number": 2,
+          "route": "fallback",
+          "day": "2026-12-11",
+          "state": "completed",
+          "reserved": 304,
+          "accounted": 67,
+          "input_tokens": 28,
+          "output_tokens": 39,
+          "usage_known": true,
+          "http_status": 200,
+          "started_at": "2026-12-11T19:32:10.590021Z",
+          "ended_at": "2026-12-11T19:32:10.743764Z",
+          "note": "Settled against provider-reported token usage."
+        }
+      ],
+      "spans": [
+        {
+          "name": "quota.admission",
+          "span_id": "6efcd3d0cde70ddb",
+          "start_ms": 0,
+          "duration_ms": 0.295,
+          "outcome": "ok"
+        },
+        {
+          "name": "provider.primary",
+          "span_id": "94cf9bc8423fee17",
+          "start_ms": 0.415,
+          "duration_ms": 0.961,
+          "outcome": "upstream_error"
+        },
+        {
+          "name": "quota.fallback_reservation",
+          "span_id": "3d34fb6b5e7396c8",
+          "start_ms": 1.465,
+          "duration_ms": 0.173,
+          "outcome": "ok"
+        },
+        {
+          "name": "provider.fallback",
+          "span_id": "17b8802731e7503f",
+          "start_ms": 1.727,
+          "duration_ms": 153.561,
+          "outcome": "ok"
+        },
+        {
+          "name": "gateway.total",
+          "span_id": "3edb9fa2df804f37",
+          "start_ms": 0,
+          "duration_ms": 155.32,
+          "outcome": "completed"
+        }
+      ]
+    },
+    "req_9db157105519d39759d5bd18018d6d10": {
+      "id": "req_9db157105519d39759d5bd18018d6d10",
+      "project_id": "prj_2637744adfdb49f3bdc3ae27b7822547",
+      "project_name": "Streaming reliability lab",
+      "policy_version": 1,
+      "policy": {
+        "daily_units": 10000,
+        "max_output": 128,
+        "concurrent": 2,
+        "requests_per_minute": 120,
+        "timeout_ms": 20000,
+        "cache_seconds": 300,
+        "fallback": true
+      },
+      "state": "completed",
+      "reason": "Served the earlier completed response from project cache; no upstream attempt.",
+      "scenario": "healthy",
+      "provider_kind": "mlx",
+      "input_hash": "d10b6345e8f8edf38a737cc10aef57382187f14f13fa8563238085076858c81c",
+      "input_bytes": 80,
+      "max_tokens": 96,
+      "started_at": "2026-12-11T19:32:10.586293Z",
+      "ended_at": "2026-12-11T19:32:10.587069Z",
+      "trace_id": "03a160b055456a32edc78185666b1953",
+      "answer": "Retrying after streamed content can mix two answers because the first answer may have already been delivered, and the second answer is being streamed, leading to confusion or overlap in the user's experience.",
+      "cache_from": "req_f7fe27fafdf2a6f6f56404163d0d50d0",
+      "replays": 0,
+      "accounted": 0,
+      "held": 0,
+      "duration_ms": 0.698,
+      "first_token_ms": null,
+      "attempts": [],
+      "spans": [
+        {
+          "name": "quota.admission",
+          "span_id": "1285b1412a6bb3c5",
+          "start_ms": 0,
+          "duration_ms": 0.482,
+          "outcome": "ok"
+        },
+        {
+          "name": "response.cache",
+          "span_id": "6358f75eb9d81bba",
+          "start_ms": 0.645,
+          "duration_ms": 0.053,
+          "outcome": "ok"
+        }
+      ]
+    },
+    "req_f7fe27fafdf2a6f6f56404163d0d50d0": {
+      "id": "req_f7fe27fafdf2a6f6f56404163d0d50d0",
+      "project_id": "prj_2637744adfdb49f3bdc3ae27b7822547",
+      "project_name": "Streaming reliability lab",
+      "policy_version": 1,
+      "policy": {
+        "daily_units": 10000,
+        "max_output": 128,
+        "concurrent": 2,
+        "requests_per_minute": 120,
+        "timeout_ms": 20000,
+        "cache_seconds": 300,
+        "fallback": true
+      },
+      "state": "completed",
+      "reason": "Provider completed (stop).",
+      "scenario": "healthy",
+      "provider_kind": "mlx",
+      "input_hash": "d10b6345e8f8edf38a737cc10aef57382187f14f13fa8563238085076858c81c",
+      "input_bytes": 80,
+      "max_tokens": 96,
+      "started_at": "2026-12-11T19:32:09.211005Z",
+      "ended_at": "2026-12-11T19:32:09.380172Z",
+      "trace_id": "7ba1fb89aade4fabd13f1d677e8ae2eb",
+      "answer": "Retrying after streamed content can mix two answers because the first answer may have already been delivered, and the second answer is being streamed, leading to confusion or overlap in the user's experience.",
+      "cache_from": "",
+      "replays": 0,
+      "accounted": 67,
+      "held": 0,
+      "duration_ms": 169.166,
+      "first_token_ms": 47.092,
+      "attempts": [
+        {
+          "id": "att_c55744c93f287aa6d6c3829eada3fb1f",
+          "number": 1,
+          "route": "primary",
+          "day": "2026-12-11",
+          "state": "completed",
+          "reserved": 304,
+          "accounted": 67,
+          "input_tokens": 28,
+          "output_tokens": 39,
+          "usage_known": true,
+          "http_status": 200,
+          "started_at": "2026-12-11T19:32:09.211005Z",
+          "ended_at": "2026-12-11T19:32:09.379966Z",
+          "note": "Settled against provider-reported token usage."
+        }
+      ],
+      "spans": [
+        {
+          "name": "quota.admission",
+          "span_id": "3f909a8ee898dea4",
+          "start_ms": 0,
+          "duration_ms": 0.318,
+          "outcome": "ok"
+        },
+        {
+          "name": "provider.primary",
+          "span_id": "5bdcaf8550942810",
+          "start_ms": 0.389,
+          "duration_ms": 168.734,
+          "outcome": "ok"
+        },
+        {
+          "name": "gateway.total",
+          "span_id": "b49db378553489e7",
+          "start_ms": 0,
+          "duration_ms": 169.166,
+          "outcome": "completed"
+        }
+      ]
+    }
+  },
+  "default_request_id": "req_76b95e44925f9d37d9059f604b471c2d",
+  "curation": {
+    "scope": "Only original synthetic prompts and model output from the native verification script. No customer data.",
+    "read_only": true,
+    "inference_hosted": false
+  }
+}

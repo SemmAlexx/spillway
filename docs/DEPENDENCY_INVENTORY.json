@@ -1,0 +1,523 @@
+{
+  "browserProduction": [
+    {
+      "name": "@phosphor-icons/react",
+      "version": "2.1.10",
+      "license": "MIT"
+    },
+    {
+      "name": "react",
+      "version": "19.3.1",
+      "license": "MIT"
+    },
+    {
+      "name": "react-dom",
+      "version": "19.3.1",
+      "license": "MIT"
+    },
+    {
+      "name": "scheduler",
+      "version": "0.28.0",
+      "license": "MIT"
+    }
+  ],
+  "pythonProviderRuntime": [
+    {
+      "name": "annotated-doc",
+      "version": "0.0.7",
+      "license": "MIT"
+    },
+    {
+      "name": "annotated-types",
+      "version": "0.8.0",
+      "license": "MIT"
+    },
+    {
+      "name": "anyio",
+      "version": "4.16.0",
+      "license": "MIT"
+    },
+    {
+      "name": "click",
+      "version": "8.5.1",
+      "license": "BSD-3-Clause"
+    },
+    {
+      "name": "fastapi",
+      "version": "0.167.0",
+      "license": "MIT"
+    },
+    {
+      "name": "filelock",
+      "version": "4.5.1",
+      "license": "MIT"
+    },
+    {
+      "name": "fsspec",
+      "version": "2026.9.0",
+      "license": "BSD-3-Clause"
+    },
+    {
+      "name": "h11",
+      "version": "0.16.0",
+      "license": "MIT"
+    },
+    {
+      "name": "hf-xet",
+      "version": "1.8.2",
+      "license": "Apache-2.0"
+    },
+    {
+      "name": "httpcore2",
+      "version": "2.18.1",
+      "license": "BSD-3-Clause"
+    },
+    {
+      "name": "httpx2",
+      "version": "2.18.1",
+      "license": "BSD-3-Clause"
+    },
+    {
+      "name": "huggingface_hub",
+      "version": "2.7.0",
+      "license": "Apache-2.0"
+    },
+    {
+      "name": "idna",
+      "version": "3.22",
+      "license": "BSD-3-Clause"
+    },
+    {
+      "name": "Jinja2",
+      "version": "3.1.6",
+      "license": "inspect notices"
+    },
+    {
+      "name": "kernels",
+      "version": "0.19.1",
+      "license": "Apache-2.0"
+    },
+    {
+      "name": "markdown-it-py",
+      "version": "4.3.0",
+      "license": "inspect notices"
+    },
+    {
+      "name": "MarkupSafe",
+      "version": "3.0.4",
+      "license": "BSD-3-Clause"
+    },
+    {
+      "name": "mdurl",
+      "version": "0.1.2",
+      "license": "inspect notices"
+    },
+    {
+      "name": "mlx",
+      "version": "0.32.5",
+      "license": "MIT"
+    },
+    {
+      "name": "mlx-lm",
+      "version": "0.32.2",
+      "license": "MIT"
+    },
+    {
+      "name": "mlx-metal",
+      "version": "0.32.5",
+      "license": "MIT"
+    },
+    {
+      "name": "numpy",
+      "version": "2.5.5",
+      "license": "BSD-3-Clause AND 0BSD AND MIT AND Zlib AND CC0-1.0"
+    },
+    {
+      "name": "opentelemetry-api",
+      "version": "1.46.1",
+      "license": "Apache-2.0"
+    },
+    {
+      "name": "packaging",
+      "version": "26.4",
+      "license": "Apache-2.0 OR BSD-2-Clause"
+    },
+    {
+      "name": "protobuf",
+      "version": "7.37.0",
+      "license": "BSD-3-Clause"
+    },
+    {
+      "name": "pydantic",
+      "version": "2.14.4",
+      "license": "MIT"
+    },
+    {
+      "name": "pydantic_core",
+      "version": "2.50.5",
+      "license": "MIT"
+    },
+    {
+      "name": "Pygments",
+      "version": "2.21.0",
+      "license": "BSD-2-Clause"
+    },
+    {
+      "name": "PyYAML",
+      "version": "6.0.4",
+      "license": "MIT"
+    },
+    {
+      "name": "regex",
+      "version": "2026.12.10",
+      "license": "Apache-2.0 AND CNRI-Python"
+    },
+    {
+      "name": "rich",
+      "version": "15.0.0",
+      "license": "MIT"
+    },
+    {
+      "name": "safetensors",
+      "version": "0.8.0",
+      "license": "inspect notices"
+    },
+    {
+      "name": "sentencepiece",
+      "version": "0.2.3",
+      "license": "Apache-2.0"
+    },
+    {
+      "name": "shellingham",
+      "version": "1.5.4",
+      "license": "ISC License"
+    },
+    {
+      "name": "starlette",
+      "version": "1.10.0",
+      "license": "BSD-3-Clause"
+    },
+    {
+      "name": "tokenizers",
+      "version": "0.23.3",
+      "license": "inspect notices"
+    },
+    {
+      "name": "tomlkit",
+      "version": "0.15.3",
+      "license": "MIT"
+    },
+    {
+      "name": "tqdm",
+      "version": "4.70.1",
+      "license": "MPL-2.0 AND MIT"
+    },
+    {
+      "name": "transformers",
+      "version": "5.27.1",
+      "license": "Apache 2.0 License"
+    },
+    {
+      "name": "truststore",
+      "version": "0.10.5",
+      "license": "MIT"
+    },
+    {
+      "name": "typer",
+      "version": "0.29.3",
+      "license": "MIT"
+    },
+    {
+      "name": "typing-inspection",
+      "version": "0.4.5",
+      "license": "MIT"
+    },
+    {
+      "name": "typing_extensions",
+      "version": "4.16.0",
+      "license": "PSF-2.0"
+    },
+    {
+      "name": "uvicorn",
+      "version": "0.56.0",
+      "license": "BSD-3-Clause"
+    }
+  ],
+  "goModules": [
+    {
+      "name": "cel.dev/expr",
+      "version": "v0.25.3",
+      "license": "Exact upstream texts in THIRD_PARTY_NOTICES.txt"
+    },
+    {
+      "name": "cloud.google.com/go/compute/metadata",
+      "version": "v0.9.0",
+      "license": "Exact upstream texts in THIRD_PARTY_NOTICES.txt"
+    },
+    {
+      "name": "github.com/BurntSushi/toml",
+      "version": "v1.4.1-0.20240526193622-a339e1f7089c",
+      "license": "Exact upstream texts in THIRD_PARTY_NOTICES.txt"
+    },
+    {
+      "name": "github.com/cenkalti/backoff/v7",
+      "version": "v7.0.3",
+      "license": "Exact upstream texts in THIRD_PARTY_NOTICES.txt"
+    },
+    {
+      "name": "github.com/cespare/xxhash/v2",
+      "version": "v2.3.0",
+      "license": "Exact upstream texts in THIRD_PARTY_NOTICES.txt"
+    },
+    {
+      "name": "github.com/cncf/xds/go",
+      "version": "v0.0.0-20260202195803-dba9d589def2",
+      "license": "Exact upstream texts in THIRD_PARTY_NOTICES.txt"
+    },
+    {
+      "name": "github.com/envoyproxy/go-control-plane",
+      "version": "v0.14.0",
+      "license": "Exact upstream texts in THIRD_PARTY_NOTICES.txt"
+    },
+    {
+      "name": "github.com/envoyproxy/go-control-plane/envoy",
+      "version": "v1.39.1-0.20260819172001-e6e3fd93e4be",
+      "license": "Exact upstream texts in THIRD_PARTY_NOTICES.txt"
+    },
+    {
+      "name": "github.com/envoyproxy/go-control-plane/ratelimit",
+      "version": "v0.1.0",
+      "license": "Exact upstream texts in THIRD_PARTY_NOTICES.txt"
+    },
+    {
+      "name": "github.com/envoyproxy/protoc-gen-validate",
+      "version": "v1.3.3",
+      "license": "Exact upstream texts in THIRD_PARTY_NOTICES.txt"
+    },
+    {
+      "name": "github.com/go-jose/go-jose/v4",
+      "version": "v4.1.4",
+      "license": "Exact upstream texts in THIRD_PARTY_NOTICES.txt"
+    },
+    {
+      "name": "github.com/go-logr/logr",
+      "version": "v1.4.4",
+      "license": "Exact upstream texts in THIRD_PARTY_NOTICES.txt"
+    },
+    {
+      "name": "github.com/go-logr/stdr",
+      "version": "v1.2.2",
+      "license": "Exact upstream texts in THIRD_PARTY_NOTICES.txt"
+    },
+    {
+      "name": "github.com/golang/glog",
+      "version": "v1.2.5",
+      "license": "Exact upstream texts in THIRD_PARTY_NOTICES.txt"
+    },
+    {
+      "name": "github.com/golang/protobuf",
+      "version": "v1.5.4",
+      "license": "Exact upstream texts in THIRD_PARTY_NOTICES.txt"
+    },
+    {
+      "name": "github.com/google/go-cmp",
+      "version": "v0.7.0",
+      "license": "Exact upstream texts in THIRD_PARTY_NOTICES.txt"
+    },
+    {
+      "name": "github.com/google/uuid",
+      "version": "v1.6.0",
+      "license": "Exact upstream texts in THIRD_PARTY_NOTICES.txt"
+    },
+    {
+      "name": "github.com/GoogleCloudPlatform/opentelemetry-operations-go/detectors/gcp",
+      "version": "v1.35.0",
+      "license": "Exact upstream texts in THIRD_PARTY_NOTICES.txt"
+    },
+    {
+      "name": "github.com/grpc-ecosystem/grpc-gateway/v2",
+      "version": "v2.34.0",
+      "license": "Exact upstream texts in THIRD_PARTY_NOTICES.txt"
+    },
+    {
+      "name": "github.com/mattn/go-sqlite3",
+      "version": "v1.14.53",
+      "license": "Exact upstream texts in THIRD_PARTY_NOTICES.txt"
+    },
+    {
+      "name": "github.com/planetscale/vtprotobuf",
+      "version": "v0.6.1-0.20240319094008-0393e58bdf10",
+      "license": "Exact upstream texts in THIRD_PARTY_NOTICES.txt"
+    },
+    {
+      "name": "github.com/spiffe/go-spiffe/v2",
+      "version": "v2.8.1",
+      "license": "Exact upstream texts in THIRD_PARTY_NOTICES.txt"
+    },
+    {
+      "name": "github.com/stretchr/testify",
+      "version": "v1.12.1",
+      "license": "Exact upstream texts in THIRD_PARTY_NOTICES.txt"
+    },
+    {
+      "name": "go.opentelemetry.io/auto/sdk",
+      "version": "v1.2.2",
+      "license": "Exact upstream texts in THIRD_PARTY_NOTICES.txt"
+    },
+    {
+      "name": "go.opentelemetry.io/contrib/detectors/gcp",
+      "version": "v1.45.0",
+      "license": "Exact upstream texts in THIRD_PARTY_NOTICES.txt"
+    },
+    {
+      "name": "go.opentelemetry.io/otel",
+      "version": "v1.48.0",
+      "license": "Exact upstream texts in THIRD_PARTY_NOTICES.txt"
+    },
+    {
+      "name": "go.opentelemetry.io/otel/exporters/otlp/otlptrace",
+      "version": "v1.48.0",
+      "license": "Exact upstream texts in THIRD_PARTY_NOTICES.txt"
+    },
+    {
+      "name": "go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracehttp",
+      "version": "v1.48.0",
+      "license": "Exact upstream texts in THIRD_PARTY_NOTICES.txt"
+    },
+    {
+      "name": "go.opentelemetry.io/otel/log",
+      "version": "v1.48.0",
+      "license": "Exact upstream texts in THIRD_PARTY_NOTICES.txt"
+    },
+    {
+      "name": "go.opentelemetry.io/otel/log/global",
+      "version": "v1.48.0",
+      "license": "Exact upstream texts in THIRD_PARTY_NOTICES.txt"
+    },
+    {
+      "name": "go.opentelemetry.io/otel/metric",
+      "version": "v1.48.0",
+      "license": "Exact upstream texts in THIRD_PARTY_NOTICES.txt"
+    },
+    {
+      "name": "go.opentelemetry.io/otel/sdk",
+      "version": "v1.48.0",
+      "license": "Exact upstream texts in THIRD_PARTY_NOTICES.txt"
+    },
+    {
+      "name": "go.opentelemetry.io/otel/sdk/metric",
+      "version": "v1.48.0",
+      "license": "Exact upstream texts in THIRD_PARTY_NOTICES.txt"
+    },
+    {
+      "name": "go.opentelemetry.io/otel/trace",
+      "version": "v1.48.0",
+      "license": "Exact upstream texts in THIRD_PARTY_NOTICES.txt"
+    },
+    {
+      "name": "go.opentelemetry.io/proto/otlp",
+      "version": "v1.11.0",
+      "license": "Exact upstream texts in THIRD_PARTY_NOTICES.txt"
+    },
+    {
+      "name": "go.uber.org/goleak",
+      "version": "v1.3.0",
+      "license": "Exact upstream texts in THIRD_PARTY_NOTICES.txt"
+    },
+    {
+      "name": "go.yaml.in/yaml/v3",
+      "version": "v3.0.6",
+      "license": "Exact upstream texts in THIRD_PARTY_NOTICES.txt"
+    },
+    {
+      "name": "go.yaml.in/yaml/v4",
+      "version": "v4.0.0",
+      "license": "Exact upstream texts in THIRD_PARTY_NOTICES.txt"
+    },
+    {
+      "name": "golang.org/x/crypto",
+      "version": "v0.59.0",
+      "license": "Exact upstream texts in THIRD_PARTY_NOTICES.txt"
+    },
+    {
+      "name": "golang.org/x/exp",
+      "version": "v0.0.0-20261113113407-e3970619a1a4",
+      "license": "Exact upstream texts in THIRD_PARTY_NOTICES.txt"
+    },
+    {
+      "name": "golang.org/x/exp/typeparams",
+      "version": "v0.0.0-20231108232855-2478ac86f678",
+      "license": "Exact upstream texts in THIRD_PARTY_NOTICES.txt"
+    },
+    {
+      "name": "golang.org/x/mod",
+      "version": "v0.42.0",
+      "license": "Exact upstream texts in THIRD_PARTY_NOTICES.txt"
+    },
+    {
+      "name": "golang.org/x/net",
+      "version": "v0.63.0",
+      "license": "Exact upstream texts in THIRD_PARTY_NOTICES.txt"
+    },
+    {
+      "name": "golang.org/x/oauth2",
+      "version": "v0.36.0",
+      "license": "Exact upstream texts in THIRD_PARTY_NOTICES.txt"
+    },
+    {
+      "name": "golang.org/x/sync",
+      "version": "v0.25.0",
+      "license": "Exact upstream texts in THIRD_PARTY_NOTICES.txt"
+    },
+    {
+      "name": "golang.org/x/sys",
+      "version": "v0.50.0",
+      "license": "Exact upstream texts in THIRD_PARTY_NOTICES.txt"
+    },
+    {
+      "name": "golang.org/x/term",
+      "version": "v0.48.0",
+      "license": "Exact upstream texts in THIRD_PARTY_NOTICES.txt"
+    },
+    {
+      "name": "golang.org/x/text",
+      "version": "v0.44.0",
+      "license": "Exact upstream texts in THIRD_PARTY_NOTICES.txt"
+    },
+    {
+      "name": "golang.org/x/tools",
+      "version": "v0.52.1-0.20261106145633-d407941a339a",
+      "license": "Exact upstream texts in THIRD_PARTY_NOTICES.txt"
+    },
+    {
+      "name": "gonum.org/v1/gonum",
+      "version": "v0.17.0",
+      "license": "Exact upstream texts in THIRD_PARTY_NOTICES.txt"
+    },
+    {
+      "name": "google.golang.org/genproto/googleapis/api",
+      "version": "v0.0.0-20261202194610-22e8acf14972",
+      "license": "Exact upstream texts in THIRD_PARTY_NOTICES.txt"
+    },
+    {
+      "name": "google.golang.org/genproto/googleapis/rpc",
+      "version": "v0.0.0-20261202194610-22e8acf14972",
+      "license": "Exact upstream texts in THIRD_PARTY_NOTICES.txt"
+    },
+    {
+      "name": "google.golang.org/grpc",
+      "version": "v1.85.0",
+      "license": "Exact upstream texts in THIRD_PARTY_NOTICES.txt"
+    },
+    {
+      "name": "google.golang.org/protobuf",
+      "version": "v1.36.12",
+      "license": "Exact upstream texts in THIRD_PARTY_NOTICES.txt"
+    },
+    {
+      "name": "honnef.co/go/tools",
+      "version": "v0.8.2",
+      "license": "Exact upstream texts in THIRD_PARTY_NOTICES.txt"
+    }
+  ]
+}
